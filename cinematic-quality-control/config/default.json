@@ -1,0 +1,17 @@
+{
+  "black_luma_max": 24,
+  "black_fraction_min": 0.99,
+  "proxy_width": 160,
+  "proxy_height": 90,
+  "scene_delta": 35.0,
+  "flash_neighbor_delta": 10.0,
+  "freeze_min_frames": 4,
+  "near_freeze_delta": 0.35,
+  "blur_laplacian_variance": 12.0,
+  "blur_min_frames": 12,
+  "silence_db": -60,
+  "silence_min_seconds": 0.5,
+  "peak_threshold": 0.999,
+  "peak_min_samples": 3,
+  "audio_block_seconds": 0.1
+}

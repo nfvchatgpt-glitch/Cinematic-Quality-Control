@@ -1,0 +1,8 @@
+# Stato e collaudo v0.1
+
+Eseguito in Linux con Python 3.13.5 e FFmpeg 7.1.5. `test_qc.py`: un test end-to-end con 50 frame a 25 fps, video lossless FFV1, PCM 48 kHz. Controlli riusciti: nero a frame 5, flash a frame 10, duplicato a frame 20, freeze intorno a frame 33, silenzio, near-full-scale, metrica LUFS, 50 frame e mappatura PTS, controllo video pulito (assenza di quattro categorie), confronto versioni, creazione report HTML/CSV/JSON. Il video di controllo usa lo stesso audio di test, quindi non è un controllo audio pulito.
+`test_reference.py`: due test, shift sintetici da -4 a +4 frame a 25 fps (incluso zero), silenzio non misurabile. Questi sono test della correlazione fra segnali audio, NON del labiale.
+
+Non testati: Windows, Resolve reale, importazione Skill nella UI, file cinematografici reali, VFR/drop-frame, HDR, multicanale complesso, drift progressivo, lip-sync audiovisivo, difetti color/VFX, errori di file troncati, accuratezza a lungo metraggio. Non sono disponibili precision/recall/F1 rappresentativi. Nessuna prestazione GPU dichiarata. Le soglie sono iniziali, da calibrare con materiale reale. Le correzioni automatiche e i marker non sono implementati; PDF tramite stampa HTML, non generatore PDF autonomo.
+
+Il nucleo implementato è uno scanner diagnostico utilizzabile e un flusso di revisione guidato, non un sistema completo di certificazione cinematografica. Per collaudo di produzione, costruire un dataset etichettato di dialoghi veri, offset ±1–4 frame, drift, clip pulite, stacchi intenzionali, diversi codec/FPS, color/VFX, titoli e anomalie di esportazione. Misurare precision, recall, F1, accuratezza temporale, copertura e tempo/macchina per categoria; preregistrare soglie e tenere separati dati di calibrazione e test.

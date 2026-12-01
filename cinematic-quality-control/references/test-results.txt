@@ -1,0 +1,22 @@
+test_export_and_compare (test_qc.QC.test_export_and_compare) ... /tmp/tmpzkf67lqh/bad/report.json
+/tmp/tmpzkf67lqh/clean/report.json
+/tmp/tmpzkf67lqh/compare/report.json
+ok
+test_shifts (test_reference.Reference.test_shifts) ... ok
+test_silence (test_reference.Reference.test_silence) ... ok
+test_inventory_readonly_mock (test_v02.Integration.test_inventory_readonly_mock) ... ok
+test_merge_hash_and_candidate (test_v02.Integration.test_merge_hash_and_candidate) ... ok
+test_cache_visual_pipeline (test_v02.V02.test_cache_visual_pipeline) ... ok
+test_drift_math (test_v02.V02.test_drift_math) ... ok
+test_local_residual_and_motion (test_v02.V02.test_local_residual_and_motion) ... ok
+test_marker_plan (test_v02.V02.test_marker_plan) ... ok
+test_model_embedding_offset_math (test_v02.V02.test_model_embedding_offset_math) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 8.166s
+
+OK
+/tmp/tmp95z32tpe/cache/22ee339493e73a99d687d40a93970f125fa6a615e9c55ff83c8a6fec2480665c/tmpmmf3y0o7/report.json
+/tmp/tmp95z32tpe/first/report.json
+/tmp/tmp95z32tpe/resume/report.json
+/tmp/tmp95z32tpe/repeat/report.json
